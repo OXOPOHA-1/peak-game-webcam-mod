@@ -1,0 +1,12 @@
+<Project>
+  <!-- Where PEAK is installed. Override, in order of precedence:
+       dotnet build -p:PeakGameDir=..., a Local.props next to this file (not committed),
+       or the PEAK_GAME_DIR environment variable. -->
+  <Import Project="$(MSBuildThisFileDirectory)Local.props" Condition="Exists('$(MSBuildThisFileDirectory)Local.props')" />
+  <PropertyGroup>
+    <PeakGameDir Condition="'$(PeakGameDir)'=='' and '$(PEAK_GAME_DIR)'!=''">$(PEAK_GAME_DIR)</PeakGameDir>
+    <PeakGameDir Condition="'$(PeakGameDir)'==''">C:\Program Files (x86)\Steam\steamapps\common\PEAK</PeakGameDir>
+    <GameManaged>$(PeakGameDir)\PEAK_Data\Managed</GameManaged>
+    <LoaderCore>$(PeakGameDir)\BepInEx\core</LoaderCore>
+  </PropertyGroup>
+</Project>

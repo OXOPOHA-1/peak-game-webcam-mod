@@ -1,0 +1,22 @@
+# build output and release artefacts
+/build/
+/dist/
+bin/
+obj/
+__pycache__/
+*.pyc
+
+# machine-specific: where PEAK is installed
+/Local.props
+
+# third-party binaries (see tools/release-inputs.json for the expected files)
+/package/payload/
+/package/BepInExPack_PEAK.zip
+ffmpeg.exe
+
+# editor and OS
+.vs/
+.idea/
+*.user
+Thumbs.db
+install.log

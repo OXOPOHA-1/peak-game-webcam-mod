@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <!-- Compiles the WHOLE plugin plus every tests\*.cs file. Unity/BepInEx/Photon assemblies are
+      referenced so everything compiles; tests must exercise Unity-free logic (pure classes, ffmpeg pipes).
+      A Unity type is only loaded if a test actually calls into it. -->
+ <PropertyGroup>
+  <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  <Nullable>disable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors><NoWarn>CA1416;MSB3277;CS1701;CS1702</NoWarn>
+  <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  <OutputPath>..\build\tests\</OutputPath><AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+ </PropertyGroup>
+ <ItemGroup>
+  <Compile Include="*.cs" Exclude="LinuxBridgeTests.cs"/>
+  <Compile Include="..\plugin\**\*.cs" Exclude="..\plugin\obj\**;..\plugin\bin\**" Link="plugin\%(RecursiveDir)%(Filename)%(Extension)"/>
+ </ItemGroup>
+ <ItemGroup>
+  <Reference Include="BepInEx"><HintPath>$(LoaderCore)\BepInEx.dll</HintPath></Reference>
+  <Reference Include="0Harmony"><HintPath>$(LoaderCore)\0Harmony.dll</HintPath></Reference>
+  <Reference Include="Newtonsoft.Json"><HintPath>$(GameManaged)\Newtonsoft.Json.dll</HintPath></Reference>
+  <Reference Include="Assembly-CSharp"><HintPath>$(GameManaged)\Assembly-CSharp.dll</HintPath></Reference>
+  <Reference Include="UnityEngine"><HintPath>$(GameManaged)\UnityEngine.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManaged)\UnityEngine.CoreModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameManaged)\UnityEngine.PhysicsModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(GameManaged)\UnityEngine.IMGUIModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(GameManaged)\UnityEngine.InputLegacyModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(GameManaged)\UnityEngine.ImageConversionModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.ScreenCaptureModule"><HintPath>$(GameManaged)\UnityEngine.ScreenCaptureModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameManaged)\UnityEngine.TextRenderingModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.VideoModule"><HintPath>$(GameManaged)\UnityEngine.VideoModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.AudioModule"><HintPath>$(GameManaged)\UnityEngine.AudioModule.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.UI"><HintPath>$(GameManaged)\UnityEngine.UI.dll</HintPath></Reference>
+  <Reference Include="UnityEngine.UIModule"><HintPath>$(GameManaged)\UnityEngine.UIModule.dll</HintPath></Reference>
+  <Reference Include="Unity.InputSystem"><HintPath>$(GameManaged)\Unity.InputSystem.dll</HintPath></Reference>
+  <Reference Include="Photon3Unity3D"><HintPath>$(GameManaged)\Photon3Unity3D.dll</HintPath></Reference>
+  <Reference Include="PhotonRealtime"><HintPath>$(GameManaged)\PhotonRealtime.dll</HintPath></Reference>
+  <Reference Include="PhotonUnityNetworking"><HintPath>$(GameManaged)\PhotonUnityNetworking.dll</HintPath></Reference>
+  <Reference Include="PhotonVoice"><HintPath>$(GameManaged)\PhotonVoice.dll</HintPath></Reference>
+  <Reference Include="PhotonVoice.API"><HintPath>$(GameManaged)\PhotonVoice.API.dll</HintPath></Reference>
+  <Reference Include="PhotonVoice.PUN"><HintPath>$(GameManaged)\PhotonVoice.PUN.dll</HintPath></Reference>
+  <Reference Include="Zorro.Core.Runtime"><HintPath>$(GameManaged)\Zorro.Core.Runtime.dll</HintPath></Reference>
+  <Reference Include="Sirenix.Serialization"><HintPath>$(GameManaged)\Sirenix.Serialization.dll</HintPath></Reference>
+  <Reference Include="Sirenix.Utilities"><HintPath>$(GameManaged)\Sirenix.Utilities.dll</HintPath></Reference>
+  <Reference Include="Sirenix.OdinInspector.Attributes"><HintPath>$(GameManaged)\Sirenix.OdinInspector.Attributes.dll</HintPath></Reference>
+ </ItemGroup>
+ <ItemGroup><AssemblyMetadata Include="PeakGameDir" Value="$(PeakGameDir)"/></ItemGroup>
+</Project>

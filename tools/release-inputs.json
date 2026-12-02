@@ -1,0 +1,6 @@
+{
+  "comment": "Third-party binaries bundled into every release. Package.ps1 and linux/package_linux.py refuse different bytes; update a hash here only together with THIRD-PARTY.md.",
+  "ffmpeg.exe": { "path": "package/payload/ffmpeg.exe", "sha256": "228d7a8556258de907fdb55f36850078ebc7680b84ec30d84ea02e99bec1d1eb" },
+  "ffmpeg.LICENSE": { "path": "package/payload/ffmpeg.LICENSE", "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903" },
+  "BepInExPack_PEAK.zip": { "path": "package/BepInExPack_PEAK.zip", "sha256": "a71432613ab0b2f560046bc341d949c9d853b4f5d5223ab5e7f2ef1f113522e7" }
+}
