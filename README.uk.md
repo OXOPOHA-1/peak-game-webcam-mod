@@ -4,7 +4,7 @@
 
 Мод для гри **[PEAK](https://store.steampowered.com/app/3527290/PEAK/)** — вебкамера кожного гравця ширяє над головою його скаута.
 
-[`EN`](README.md) · [`RU`](README.ru.md) · **`UK`**
+[`EN`](README.md) · [`RU`](README.ru.md) · **`UKR`**
 
 [![release](https://img.shields.io/github/v/release/OXOPOHA-1/peak-game-webcam-mod?style=flat-square&label=release&labelColor=16181b&color=4adb8b)](../../releases/latest)
 [![PEAK](https://img.shields.io/badge/PEAK-3.1.0-f5bb45?style=flat-square&labelColor=16181b)](https://store.steampowered.com/app/3527290/PEAK/)
