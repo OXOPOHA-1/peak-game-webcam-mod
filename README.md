@@ -7,7 +7,7 @@ A game mod for **[PEAK](https://store.steampowered.com/app/3527290/PEAK/)** — 
 **`EN`** · [`RU`](README.ru.md) · [`UKR`](README.uk.md)
 
 [![release](https://img.shields.io/github/v/release/OXOPOHA-1/peak-game-webcam-mod?style=flat-square&label=release&labelColor=16181b&color=4adb8b)](../../releases/latest)
-[![PEAK](https://img.shields.io/badge/PEAK-3.1.0-f5bb45?style=flat-square&labelColor=16181b)](https://store.steampowered.com/app/3527290/PEAK/)
+[![PEAK](https://img.shields.io/badge/PEAK-3.2.0-f5bb45?style=flat-square&labelColor=16181b)](https://store.steampowered.com/app/3527290/PEAK/)
 [![BepInEx](https://img.shields.io/badge/BepInEx-5.4-c3cbd2?style=flat-square&labelColor=16181b)](https://thunderstore.io/c/peak/p/BepInEx/BepInExPack_PEAK/)
 [![license](https://img.shields.io/badge/license-GPL--3.0-c3cbd2?style=flat-square&labelColor=16181b)](LICENSE)
 
@@ -145,7 +145,7 @@ release script expects and their hashes.
 
 ## ▲ Status
 
-Tested on PEAK 3.1.0 with BepInEx 5.4.23. Small sessions work well; lobbies of eight or more have not been
+Tested on PEAK 3.2.0 with BepInEx 5.4.23. Small sessions work well; lobbies of eight or more have not been
 measured yet, so treat large groups as an experiment and tell us how it went.
 
 ## ▲ License

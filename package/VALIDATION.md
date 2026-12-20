@@ -8,7 +8,7 @@ Automated, on every release build:
 - the menu logic and its texts in English, Russian and Ukrainian; settings migration from older versions;
 - the installer: clean install, upgrade over older builds, cancel and rollback, removal.
 
-In the game (PEAK 3.1.0): the built-in self-check with a test picture — capture, encoding, publishing,
+In the game (PEAK 3.1.0, and again on 3.2.0): the built-in self-check with a test picture — capture, encoding, publishing,
 changing settings without interrupting the stream, the menu and its keys.
 
 Played: small sessions. Lobbies of eight or more players have not been measured yet.

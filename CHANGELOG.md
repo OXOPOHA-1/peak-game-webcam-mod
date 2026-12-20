@@ -2,7 +2,7 @@
 
 ## 0.6.0
 
-- Works with PEAK 3.1.0.
+- Works with PEAK 3.1.0 and 3.2.0 (checked again on 3.2.0 on 20 December 2026; the build did not need to change).
 - The menu speaks English, Russian and Ukrainian and follows the language chosen in the game.
   The Windows and Linux installers are translated too.
 - New look for the menu: neutral dark panel, green only where something is on. The window can be
